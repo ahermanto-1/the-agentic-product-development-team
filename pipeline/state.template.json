@@ -1,0 +1,43 @@
+{
+  "feature": "",
+  "feature_id": "",
+  "created": "",
+  "pipeline_phase": "briefing",
+  "pipeline_status": "in_progress",
+  "human_approved": false,
+
+  "artifacts": {
+    "brief": {
+      "path": null,
+      "status": "not_started"
+    },
+    "prd": {
+      "path": null,
+      "status": "not_started",
+      "key_decisions": [],
+      "open_questions": [],
+      "approved_by": null,
+      "approved_date": null
+    },
+    "design": {
+      "path": null,
+      "figma_url": null,
+      "status": "not_started",
+      "screens": [],
+      "approved_by": null,
+      "approved_date": null
+    },
+    "tech_design": {
+      "path": null,
+      "status": "not_started",
+      "approved_by": null,
+      "approved_date": null
+    }
+  },
+
+  "tickets": [],
+
+  "review_queue": [],
+
+  "agent_log": []
+}
